@@ -106,6 +106,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo: the terms https://navimow.segway.com/policies/terms-of-service grant no licence to the Marks (logos) except by separate written agreement; Navimow B.V. read in the footer of https://navimow.segway.com/; Segway owner not read, so 'their respective owner'.
 - **Not a duplicate** (checked 2026-10-16): the store index (433 entries,
   generated 2026-10-16T11:15Z) and its `rejected.json` have no Navimow,
   Segway or Ninebot integration (mowers in the store: LM1LC3N7/

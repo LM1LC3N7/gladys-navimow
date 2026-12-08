@@ -3,8 +3,7 @@
 **Connecteur non officiel, sans lien avec Segway ni Navimow.** Il amène vos
 tondeuses robots Segway Navimow (les modèles sans fil périphérique) dans
 Gladys par le cloud Navimow, celui de l'application Navimow, avec la même
-connexion que celle que Segway propose à Home Assistant. Navimow et Segway
-sont des marques de leurs propriétaires.
+connexion que celle que Segway propose à Home Assistant.
 
 > **Version de développement (0.1).** Construite à partir de la documentation
 > et des intégrations de Segway, et testée avec des réponses simulées : elle
@@ -142,3 +141,5 @@ L'intégration n'utilise que l'état de vos tondeuses : les positions que
 Segway envoie avec l'avancement sont jetées aussitôt, jamais stockées ni
 affichées. Le jeton de session ne va que chez Segway et n'apparaît jamais
 dans un log, un état ou une scène.
+
+Navimow et son logo sont des marques de Navimow B.V. ; Segway et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Navimow ni Segway, et non approuvée par eux.

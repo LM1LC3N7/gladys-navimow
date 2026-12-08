@@ -62,3 +62,5 @@ SOFTWARE.
   (MIT).
 - `mqtt` (mqtt.js, MIT) and its dependencies (MIT, ISC, 0BSD, BSD-3-Clause),
   installed from npm into the image with their own licence files.
+
+Navimow and its logo are trademarks of Navimow B.V.; Segway and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Navimow or Segway.

@@ -3,8 +3,7 @@
 **Unofficial connector, not affiliated with Segway or Navimow.** It brings
 your Segway Navimow robotic mowers (the models without a perimeter wire) into
 Gladys through the Navimow cloud, the one of the Navimow app, with the same
-sign-in Segway offers to Home Assistant. Navimow and Segway are trademarks of
-their owners.
+sign-in Segway offers to Home Assistant.
 
 > **Development version (0.1).** Built from Segway's own documentation and
 > integrations, and tested against simulated answers: it has not run with a
@@ -130,3 +129,5 @@ The integration uses the state of your mowers only: the positions Segway
 sends with the progress are dropped at once, never stored nor shown. The
 session token goes to Segway only and never appears in a log, a status or a
 scene.
+
+Navimow and its logo are trademarks of Navimow B.V.; Segway and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Navimow or Segway.
